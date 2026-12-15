@@ -7,6 +7,7 @@
     --muted: #53627a;
     --primary: #4338ca;
     --primary-hover: #3730a3;
+    --invalid: #b91c1c;
     --accent: #ede9fe;
     --border: #dce3ee;
     --shadow: 0 12px 32px rgb(23 36 59 / 7%);
@@ -24,6 +25,7 @@
         --muted: #b6c3d6;
         --primary: #a5b4fc;
         --primary-hover: #c7d2fe;
+        --invalid: #fca5a5;
         --accent: #2b3454;
         --border: #35435a;
         --shadow: 0 12px 32px rgb(0 0 0 / 18%);
@@ -42,6 +44,7 @@
     --muted: #b6c3d6;
     --primary: #a5b4fc;
     --primary-hover: #c7d2fe;
+    --invalid: #fca5a5;
     --accent: #2b3454;
     --border: #35435a;
     --shadow: 0 12px 32px rgb(0 0 0 / 18%);
@@ -58,6 +61,7 @@
     --muted: #53627a;
     --primary: #4338ca;
     --primary-hover: #3730a3;
+    --invalid: #b91c1c;
     --accent: #ede9fe;
     --border: #dce3ee;
     --shadow: 0 12px 32px rgb(23 36 59 / 7%);
@@ -281,6 +285,11 @@ main :focus-visible {
     opacity: 1;
 }
 
+.form-group input:user-invalid,
+.form-group textarea:user-invalid {
+    border-color: var(--invalid);
+}
+
 .form-group textarea {
     min-height: 150px;
     resize: vertical;
@@ -291,6 +300,7 @@ main :focus-visible {
 }
 
 @media (max-width: 900px) {
+    .cards,
     .team-cards {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
